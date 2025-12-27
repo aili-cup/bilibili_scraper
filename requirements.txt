@@ -1,0 +1,5 @@
+# B站爬虫项目依赖
+cryptography>=46.0.3
+drissionpage>=4.1.1.2
+pymysql>=1.1.2
+lxml>=4.9.0

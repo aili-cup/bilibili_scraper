@@ -1,0 +1,11 @@
+[project]
+name = "bilibili-scraper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=46.0.3",
+    "drissionpage>=4.1.1.2",
+    "pymysql>=1.1.2",
+]

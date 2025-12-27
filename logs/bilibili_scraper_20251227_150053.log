@@ -1,0 +1,9 @@
+2025-12-27 15:00:57 - bilibili_scraper.database - ERROR - 创建初始数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2025-12-27 15:01:01 - bilibili_scraper.database - ERROR - 创建初始数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2025-12-27 15:01:01 - bilibili_scraper.database - INFO - ✓ 数据库连接池初始化成功
+2025-12-27 15:01:01 - bilibili_scraper - INFO - 正在初始化数据存储...
+2025-12-27 15:01:05 - bilibili_scraper.database - ERROR - 获取数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2025-12-27 15:01:05 - bilibili_scraper.database - ERROR - 数据库表初始化失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2025-12-27 15:01:05 - bilibili_scraper - ERROR - 数据库表初始化失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")
+2025-12-27 15:01:05 - bilibili_scraper.database - DEBUG - 数据库连接池已关闭
+2025-12-27 15:01:05 - bilibili_scraper - INFO - 程序已正常退出
